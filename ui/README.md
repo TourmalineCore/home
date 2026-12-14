@@ -105,6 +105,6 @@ When the Privacy Policy document gets updated and you want the user to be notifi
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
-
+ 
 - [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
