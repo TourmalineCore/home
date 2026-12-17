@@ -12,7 +12,7 @@ repositories:
   - name: home-db-backupper
     url: git+https://github.com/TourmalineCore/home.git@db-backupper?ref=9689ff2edff41da62c3fdf232bb71935000d9404
   - name: home-env-synchronizer
-    url: git+https://github.com/TourmalineCore/home.git@env-synchronizer?ref=24c17fb0d381ae0f0b5ddc2933c16a2883e45ce9
+    url: git+https://github.com/TourmalineCore/home.git@env-synchronizer?ref=01a6401994d6854d138910d2c9991dbc5ff27e43
     
 environments:
   prod:
@@ -109,7 +109,7 @@ releases:
     chart: home-env-synchronizer/home-env-synchronizer
     values:
       # https://helmfile.readthedocs.io/en/latest/#loading-remote-environment-values-files
-      - git::https://github.com/TourmalineCore/home.git@/env-synchronizer/ci/values.yaml?ref=24c17fb0d381ae0f0b5ddc2933c16a2883e45ce9
+      - git::https://github.com/TourmalineCore/home.git@/env-synchronizer/ci/values.yaml?ref=01a6401994d6854d138910d2c9991dbc5ff27e43
       - values.yaml.gotmpl
       - values-env-synchronizer.yaml.gotmpl
     hooks:
