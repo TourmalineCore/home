@@ -98,7 +98,7 @@ releases:
       - ingress-nginx
     values:
       # https://helmfile.readthedocs.io/en/latest/#loading-remote-environment-values-files
-      - git::https://github.com/TourmalineCore/home.git@/ui/ci/values.yaml?ref=0427b7188162e4b199b7ecae55b1e27e11d48097
+      - git::https://github.com/TourmalineCore/home.git@/ui/ci/values.yaml?ref=069aceb7ed98be888829a2bff3700fae5e8c54f5
       - values.yaml.gotmpl
       - values-ui.yaml.gotmpl    
 
